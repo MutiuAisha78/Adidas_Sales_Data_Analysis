@@ -61,6 +61,13 @@ The workbook contains five analytical worksheets:
 | trend | Monthly and quarterly sales aggregations comparing 2020 and 2021. |
 | Sheet7 | Summary tables covering product categories, regions, retailers and sales methods. |
 | Data Sales Adidas | Prepared transactional dataset used for the analysis. |
+## Dashboard Preview
+
+### Upper Dashboard
+![Adidas Dashboard Top](Adidas_Dashboard_Top.jpg)
+
+### Lower Dashboard
+![Adidas Dashboard Bottom](Adidas_Dashboard_Bottom.jpg)
 
 Key Findings
 
