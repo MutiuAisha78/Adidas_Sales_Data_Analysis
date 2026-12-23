@@ -108,7 +108,9 @@ The findings highlight several areas for business consideration:
 
 Project Deliverables
 
-Adidas_Sales_Analysis.xlsx– Excel workbook containing the prepared dataset, analytical PivotTables, trend summaries and interactive sales performance dashboard.
+- **Adidas_Sales_Analysis.xlsx** – Excel workbook containing the prepared dataset, analytical PivotTables, trend summaries and interactive sales performance dashboard.
+
+- **Adidas_Group_Analysis_Presentation.pptx** – Group capstone presentation examining product profitability, regional performance, retailer and channel efficiency, sales growth and business recommendations.
 
 Conclusion
 
