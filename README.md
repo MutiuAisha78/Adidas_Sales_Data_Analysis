@@ -104,5 +104,6 @@ Project Deliverables
 Adidas_Sales_Analysis.xlsx– Excel workbook containing the prepared dataset, analytical PivotTables, trend summaries and interactive sales performance dashboard.
 
 Conclusion
+
 This project demonstrates how Microsoft Excel can be used to transform transactional sales data into meaningful business intelligence. Through data preparation, performance analysis and interactive visualisation, the dashboard provides a structured view of Adidas sales performance across products, regions, retailers and sales channels.
 
