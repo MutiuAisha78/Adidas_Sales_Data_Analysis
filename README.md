@@ -110,7 +110,7 @@ Project Deliverables
 
 - **Adidas_Sales_Analysis.xlsx** – Excel workbook containing the prepared dataset, analytical PivotTables, trend summaries and interactive sales performance dashboard.
 
-- **Adidas_Group_Analysis_Presentation.pptx** – Group capstone presentation examining product profitability, regional performance, retailer and channel efficiency, sales growth and business recommendations.
+- **Adidas_Group_Analysis_Presentation.pptx** – Collaborative capstone presentation developed by Subgroup 2C, translating the sales analysis into business insights and recommendations on product profitability, regional performance, retailer efficiency, sales channels and inventory planning.
 
 Conclusion
 
