@@ -67,7 +67,7 @@ The workbook contains five analytical worksheets:
 ![Adidas Dashboard Top](Adidas_Dashboard_Top.jpg)
 
 ### Lower Dashboard
-![Adidas Dashboard Bottom](Adidas_Dashboard_Bottom.jpg)
+![Adidas Dashboard Bottom](Adidas_Dasboard_Bottom.jpg)
 
 Key Findings
 
